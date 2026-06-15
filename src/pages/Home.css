@@ -1,0 +1,292 @@
+.hero-section {
+  height: 100vh;
+  width: 100%;
+}
+
+.hero-swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.hero-sub {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  font-weight: 300;
+}
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home-section {
+  padding: 100px 24px;
+}
+
+.max-width-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.stats-section {
+  padding: 80px 24px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.stat-item h3 {
+  font-size: 3.5rem;
+  color: var(--accent-gold);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feat-icon {
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.cta-section {
+  padding: 100px 24px;
+  background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.cta-content h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.cta-content p {
+  margin-bottom: 30px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .hero-title { font-size: 3rem; }
+  .hero-btns { flex-direction: column; gap: 12px; }
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+
+/* new css */
+/* Responsive Structural Overrides for Carousels */
+.hero-section {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-color: #0c0c0c;
+}
+
+.hero-swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 7s ease; /* Subtle kinetic camera movement */
+}
+
+/* Elegant slow zoom on the active slide image */
+.swiper-slide-active {
+  transform: scale(1.04);
+}
+
+.hero-content {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  padding: 0 24px;
+  margin: 0 auto;
+  z-index: 10;
+  transform: translateZ(0); /* Prevents mobile subpixel blur */
+}
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4.8rem;
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.hero-title .text-gold {
+  color: #D4AF37;
+  display: inline-block;
+}
+
+.hero-sub {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  color: #e0e0e0;
+  max-width: 650px;
+  margin: 0 auto 40px auto;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Swiper UI Theme Personalization */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #D4AF37 !important;
+  transform: scale(0.75);
+  transition: all 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #ffffff !important;
+  transform: scale(0.85);
+}
+
+.swiper-pagination-bullet-active {
+  background: #D4AF37 !important;
+  width: 24px !important;
+  border-radius: 4px !important;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+/* Tablets (iPad, Portrait Monitors) */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .hero-sub {
+    font-size: 1.05rem;
+    max-width: 550px;
+  }
+  
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important; /* Conceals tracking arrows on tablets for clean viewport spaces */
+  }
+}
+
+/* Mobile Devices (Smartphones) */
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2.5rem;
+    padding: 0 10px;
+    margin-bottom: 15px;
+  }
+
+  .hero-sub {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    padding: 0 5px;
+  }
+
+  .hero-btns {
+    flex-direction: column; /* Stacks button inputs cleanly on small screen sizes */
+    gap: 12px;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  /* Make sure buttons take full width when stacked */
+  .hero-btns > a, 
+  .hero-btns > button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Centers the More Services button layout container */
+.services-actions-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 50px; /* Gives nice breathing room below the cards */
+}

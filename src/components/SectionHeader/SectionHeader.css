@@ -1,0 +1,39 @@
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-header.text-center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-header .subtitle {
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.section-header .title {
+  font-size: 2.8rem;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.section-header .gold-divider {
+  width: 60px;
+  height: 2px;
+  background-color: var(--accent-gold);
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .section-header .title {
+    font-size: 2.2rem;
+  }
+}
